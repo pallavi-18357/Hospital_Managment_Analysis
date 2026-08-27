@@ -8,6 +8,7 @@ The goal of this project is to create a Hospital Emergency Room Analysis Dashboa
 
 The dashboard is designed to help identify patterns and areas where emergency room services can be improved.
 
+
 ## 🎯 Project Objectives
 Analyze the number of patients visiting the Emergency Room.
 Monitor average patient waiting time.
@@ -18,11 +19,13 @@ Measure how many patients are seen within 30 minutes.
 Identify departments receiving the most referrals.
 Generate useful insights to support better healthcare service management.
 
+
 ## 📊 Key KPIs
 1. Number of Patients
 2. Average Wait Time
 3. Patient Satisfaction Score
 The project requirements specify using trend visualizations such as area sparklines for these KPIs.
+
 
 ## 📈 Dashboard Visualizations
 
@@ -35,6 +38,7 @@ Gender Analysis — Number of patients by gender
 Department Referrals — Departments receiving the highest number of referrals
 
 These visualization requirements are defined in the project documentation.
+
 
 ## 🛠️ Project Workflow
 
@@ -51,7 +55,6 @@ Creating Pivot Tables and Dashboard Layout
 Chart Development and Formatting
 Dashboard / Report Development
 Insights Generation
-
 
 
 ## 🧮 Data & Calculations
@@ -76,11 +79,11 @@ Age and gender distribution
 Timeliness of patient service
 Departments receiving the most referrals
 
-The purpose of these insights is to help stakeholders make informed decisions around patient management and service improvement.
 
 ## 🖥️ Final Dashboard
 
 The project concludes with a final dashboard/report that brings together the KPIs, charts, and analysis into a single view.
+
 
 ## 🔧 Tools & Technologies
 Microsoft Excel
@@ -91,8 +94,11 @@ Pivot Tables
 Data Visualization
 Dashboard Design
 Data Analysis
-📂 Project Structure
+
+
+## 📂 Project Structure
 Hospital-Emergency-Room-Dashboard/
+
 │
 ├── README.md
 ├── Dashboard/
@@ -106,12 +112,14 @@ Hospital-Emergency-Room-Dashboard/
 
 Update the file names and folders above according to the files you actually upload to GitHub.
 
+
 ## 🚀 How to Use
 Download or clone this repository.
 Open the dashboard file in Microsoft Excel.
 Explore the KPIs and visualizations.
 Use the filters/interactions available in the dashboard to analyze patient data.
 Review the resulting trends and insights.
+
 
 ## 📌 Project Highlights
 End-to-end data analysis workflow
