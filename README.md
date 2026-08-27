@@ -1,6 +1,6 @@
 # Hospital Emergency Room Analysis Dashboard 🏥
 
-![Hospital Emergency Room Dashboard](Dashboard.png)
+![Dashboard](https://github.com/pallavi-18357/Hospital_Managment_Analysis/blob/main/Dashboard%20.png)
 
 An end-to-end data analysis and dashboard project focused on analyzing Hospital Emergency Room (ER) data to improve operational efficiency, understand patient patterns, and provide useful insights for better decision-making.
 
